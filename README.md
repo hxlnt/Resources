@@ -200,6 +200,7 @@ A collection of design and programming resources for students, indie developers,
 - [Visual Studio Code Key Bindings](http://code.visualstudio.com/docs/customization/keybindings): Printable PDFs of key combos for VS Code on Mac/Windows/Linux. Become super-fast and super-strong!
 
 ------
+- [WeekLife](https://letmethink.cc/app/weeklife/) - A lightweight life check-in tool for reclaiming everyday life beyond work.
 
 ### Python
 - _[Automate the Boring Stuff with Python: Practical Programming for Total Beginners](https://automatetheboringstuff.com/)_: A book that starts with programming basics and goes through a number of practical projects in Python--available for purchase, as a free PDF, and in video form.
